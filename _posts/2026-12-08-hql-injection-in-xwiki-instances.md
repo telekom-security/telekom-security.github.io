@@ -75,8 +75,8 @@ We do not share the full proof of concept publicly to prevent misuse of the vuln
 - **Remediation period:** XWiki SAS and the maintainers coordinate a backport for customers who cannot readily upgrade. We extend the disclosure window to give those customers time to patch.
 - **September 29, 2026:** Initial planned disclosure date.
 - **October 21, 2026:** Revised planned disclosure date.
-- **November 1, 2026:** Final planned disclosure date, allowing more time for operators to deploy and verify fixes.
-- **November 2, 2026:** This advisory is published with the patched releases.
+- **November 1, 2026:** Final planned disclosure date.
+- **December 8, 2026:** This blog post is published.
 
 ### Credits
 
