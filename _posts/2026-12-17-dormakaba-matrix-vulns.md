@@ -1,7 +1,7 @@
 ---
 title: 'Multiple vulnerabilities in dormakaba MATRIX'
 header: 'Multiple vulnerabilities in dormakaba MATRIX'
-og_description: 'Multiple vulnerabilities including unauthenticated EL Injection leading to remote code execution and HQL/SQL injections in dormakaba's MATRIX products (CVEs pending)'
+og_description: 'Multiple vulnerabilities including unauthenticated EL Injection leading to remote code execution and HQL/SQL injections in dormakaba´s MATRIX products (CVEs pending)'
 tags: ['advisories']
 cwes: ['CWE-89 (SQL Injection)', 'CWE-917 (EL Injection)', 'CWE-470', 'CWE-94 (Code Injection)']
 affected_product: 'MATRIX'
